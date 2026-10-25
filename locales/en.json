@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Daniel Alberski — Software Developer · React & TypeScript",
-    "description": "Programming since 2013, professionally since 2020. I build software from architecture to deployment: web, backend, mobile and devices. Explore my software, hardware, AI and 3D-printing projects."
+    "description": "Programming since 2013, professionally since 2019. I build software from architecture to deployment: web, backend, mobile and devices. Explore my software, hardware, AI and 3D-printing projects."
   },
   "navigation": {
     "brandLabel": "Daniel Alberski — portfolio",
@@ -21,7 +21,7 @@
   },
   "portfolio": {
     "hero": {
-      "eyebrow": "PROFESSIONALLY SINCE 2020. CURIOUS SINCE 2013.",
+      "eyebrow": "PROFESSIONALLY SINCE 2019. CURIOUS SINCE 2013.",
       "lead": "I design and develop software.",
       "sublead": "From architecture to deployment.",
       "projects": "Explore projects",
@@ -38,7 +38,7 @@
       "eyebrow": "ABOUT ME",
       "title": "Software, architecture",
       "titleAccent": "and personal projects.",
-      "paragraph1": "I’ve been programming since 2013 and working professionally since 2020. I’ve built web applications, backends and mobile apps, and today I also connect software with electronics. React and TypeScript are where I have the longest track record, but I choose the technology to fit the problem, not the other way round.",
+      "paragraph1": "I’ve been programming since 2013 and working professionally since 2019. I’ve built web applications, backends and mobile apps, and today I also connect software with electronics. React and TypeScript are where I have the longest track record, but I choose the technology to fit the problem, not the other way round.",
       "paragraph2": "In my professional work, I’ve worked on software architecture and as a Tech Lead while continuing to write code. I therefore tested architectural decisions directly in the implementation instead of treating them as a separate stage. I take the same approach to personal projects: I start with a concrete problem, choose the tools and bring the solution to a working state.",
       "journeyIntro": "I started with projects focused entirely on software. ",
       "redarkName": "Redark",

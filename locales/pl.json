@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Daniel Alberski — Software Developer · React i TypeScript",
-    "description": "Programuję od 2013 roku, komercyjnie od 2020. Tworzę oprogramowanie od architektury po wdrożenie: web, backend, aplikacje mobilne i urządzenia. Poznaj moje projekty software, hardware, AI i druku 3D."
+    "description": "Programuję od 2013 roku, komercyjnie od 2019. Tworzę oprogramowanie od architektury po wdrożenie: web, backend, aplikacje mobilne i urządzenia. Poznaj moje projekty software, hardware, AI i druku 3D."
   },
   "navigation": {
     "brandLabel": "Daniel Alberski — portfolio",
@@ -21,7 +21,7 @@
   },
   "portfolio": {
     "hero": {
-      "eyebrow": "KOMERCYJNIE OD 2020. Z CIEKAWOŚCI OD 2013.",
+      "eyebrow": "KOMERCYJNIE OD 2019. Z CIEKAWOŚCI OD 2013.",
       "lead": "Projektuję i rozwijam oprogramowanie.",
       "sublead": "Od architektury po wdrożenie.",
       "projects": "Zobacz projekty",
@@ -38,7 +38,7 @@
       "eyebrow": "O MNIE",
       "title": "Software, architektura",
       "titleAccent": "i własne projekty.",
-      "paragraph1": "Programuję od 2013 roku, a komercyjnie pracuję od 2020. Tworzyłem aplikacje webowe, backend i aplikacje mobilne, a dziś łączę oprogramowanie także z elektroniką. Najdłużej pracuję w ekosystemie React i TypeScript, ale technologię dobieram do problemu, nie odwrotnie.",
+      "paragraph1": "Programuję od 2013 roku, a komercyjnie pracuję od 2019. Tworzyłem aplikacje webowe, backend i aplikacje mobilne, a dziś łączę oprogramowanie także z elektroniką. Najdłużej pracuję w ekosystemie React i TypeScript, ale technologię dobieram do problemu, nie odwrotnie.",
       "paragraph2": "W pracy zawodowej zajmowałem się architekturą oprogramowania i pełniłem rolę Tech Leada, cały czas aktywnie pisząc kod. Decyzje architektoniczne weryfikowałem więc bezpośrednio w implementacji, zamiast traktować je jako osobny etap pracy. Ten sam sposób działania przenoszę do własnych projektów: zaczynam od konkretnego problemu, wybieram narzędzia i doprowadzam rozwiązanie do działającej wersji.",
       "journeyIntro": "Zaczynałem od projektów skupionych na samym oprogramowaniu. ",
       "redarkName": "Redark",
