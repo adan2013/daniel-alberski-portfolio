@@ -14,6 +14,7 @@ test.beforeEach(async ({ page }) => {
 
 test("metadata follows the plan and each main project has both narratives", async () => {
   expect(projects.map((p) => p.slug)).toEqual([
+    "diplos",
     "gauge-generator",
     "piguard",
     "palettes",
@@ -24,7 +25,7 @@ test("metadata follows the plan and each main project has both narratives", asyn
     "irl-tracker",
     "redark",
   ]);
-  expect(projects.filter((p) => p.caseStudy)).toHaveLength(6);
+  expect(projects.filter((p) => p.caseStudy)).toHaveLength(7);
   expect(
     projects
       .filter((p) => p.priority === "secondary")
@@ -43,20 +44,22 @@ test("metadata follows the plan and each main project has both narratives", asyn
       ).toBeGreaterThan(1000);
 });
 
-test("nine projects in a 3x3 grid with six case studies", async ({ page }) => {
+test("ten projects in a three-column grid with seven case studies", async ({
+  page,
+}) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("/");
-  await expect(page.locator(".project-card")).toHaveCount(9);
+  await expect(page.locator(".project-card")).toHaveCount(10);
   expect(
     await page
       .locator(".project-card")
       .evaluateAll((els) => els.map((e) => e.id)),
   ).toEqual(projects.map((p) => p.slug));
-  await expect(page.locator(".project-card.main .read-more")).toHaveCount(6);
+  await expect(page.locator(".project-card.main .read-more")).toHaveCount(7);
   await expect(page.locator(".project-card.secondary .read-more")).toHaveCount(
     0,
   );
-  await expect(page.locator(".project-card .case-badge")).toHaveCount(6);
+  await expect(page.locator(".project-card .case-badge")).toHaveCount(7);
   const columns = await page
     .locator("#project-list")
     .evaluate((el) => getComputedStyle(el).gridTemplateColumns.split(" "));
@@ -100,7 +103,7 @@ test("return from case study restores reading position", async ({ page }) => {
   await page.locator("#vhs-htpc .read-more").click();
   await expect(page.locator("h1")).toHaveText("VHS HTPC");
   await page.locator(".back-link").first().click();
-  await expect(page.locator(".project-card")).toHaveCount(9);
+  await expect(page.locator(".project-card")).toHaveCount(10);
   await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(y - 8);
   await expect.poll(() => page.evaluate(() => scrollY)).toBeLessThan(y + 8);
 });
@@ -206,7 +209,7 @@ test("scene stops for reduced motion and content works without JavaScript", asyn
   const nojs = await browser.newContext({ javaScriptEnabled: false });
   const staticPage = await nojs.newPage();
   await staticPage.goto("/");
-  await expect(staticPage.locator(".project-card")).toHaveCount(9);
+  await expect(staticPage.locator(".project-card")).toHaveCount(10);
   await expect(
     staticPage
       .locator("#about")
@@ -261,7 +264,7 @@ test("English routes have English document language and complete articles", asyn
 }) => {
   await page.goto("/en");
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
-  await expect(page.locator(".project-card")).toHaveCount(9);
+  await expect(page.locator(".project-card")).toHaveCount(10);
   await expect(page.locator("#palettes h3")).toHaveText(
     "Eyeshadow palettes · OpenSCAD",
   );

@@ -6,7 +6,7 @@ export type Localized = Record<Locale, string>;
 export type Track = "software" | "hardware" | "ai" | "3d";
 export type Media = {
   label: Localized;
-  ratio: "16/10" | "16/9" | "1/1";
+  ratio: "16/10" | "16/9" | "4/3" | "1/1";
   fit?: "cover" | "contain";
   src?: string;
   alt?: Localized;
@@ -57,6 +57,62 @@ export const tracks: { id: Track; name: Localized }[] = [
   },
 ];
 export const projects: Project[] = [
+  {
+    slug: "diplos",
+    name: "Diplos",
+    date: "2026-11",
+    tracks: ["software", "ai", "3d"],
+    priority: "main",
+    tags: ["React Native", "Expo", "TypeScript", "Supabase", "Druk 3D"],
+    caseStudy: "diplos",
+    summary: l(
+      "Aplikacja na iOS i Androida, która zamienia telefon w biurkowy smart display. Zaczęła się od mojego starego telefonu i zaprojektowanej do niego obudowy z druku 3D. Rozwijam cały produkt samodzielnie z pomocą AI, ucząc się także procesu wydawania w sklepach. Obecnie trwa beta z kilkudziesięcioma testerami.",
+      "An iOS and Android app that turns a phone into a desk display. It started with my old phone and a custom 3D-printed enclosure. I develop the entire product myself with AI assistance, while also learning the app store release process. It is currently in beta with several dozen testers.",
+    ),
+    premise: l(
+      "Od starego telefonu na biurku do własnej aplikacji mobilnej.",
+      "From an old phone on my desk to a mobile app of my own.",
+    ),
+    role: l(
+      "Pomysł, projekt i rozwój aplikacji, backend, strona, obudowa 3D oraz przygotowanie wydania",
+      "Concept, app design and development, backend, website, 3D enclosure and release preparation",
+    ),
+    media: [
+      {
+        label: l(
+          "Diplos — grafika przygotowana do Google Play",
+          "Diplos — artwork prepared for Google Play",
+        ),
+        alt: l(
+          "Grafika sklepowa Diplos: kalendarz i zegar obok siebie na poziomym ekranie telefonu, z kontrolkami muzyki i zadań nad panelami",
+          "Diplos store artwork: a calendar and clock side by side on a landscape phone screen, with music and task controls above the panels",
+        ),
+        ratio: "16/9",
+        fit: "contain",
+        src: "/projects/diplos-store.png",
+      },
+      {
+        label: l(
+          "Diplos na biurku w obudowie z druku 3D",
+          "Diplos on my desk in its 3D-printed enclosure",
+        ),
+        alt: l(
+          "Telefon w ciemnej obudowie z druku 3D na biurku pod monitorem, z zegarem i kalendarzem Diplos wyświetlonymi obok siebie",
+          "A phone in a dark 3D-printed enclosure on a desk below a monitor, displaying the Diplos clock and calendar side by side",
+        ),
+        ratio: "4/3",
+        src: "/projects/diplos-desk.png",
+      },
+    ],
+    links: [
+      link(
+        "Strona aplikacji",
+        "App website",
+        "https://www.diplos.app/",
+        "globe",
+      ),
+    ],
+  },
   {
     slug: "gauge-generator",
     name: "Gauge Generator 2.0",
